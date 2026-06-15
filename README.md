@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Umutcan Yagmur 👋
 
-<!--
-**umutcanyagmur/umutcanyagmur** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst / Analytics Engineer** with an M.Sc. in Computer Science (TU Darmstadt)
+and 2.5 years of hands-on Business Intelligence experience.
 
-Here are some ideas to get you started:
+I turn messy, undocumented data into reliable reporting and insights — and I'm
+building toward the data engineering side: ETL pipelines, SQL modeling, and dashboards.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔧 **Tech:** SQL · Python (pandas) · ETL/Reporting pipelines · Power BI · Docker (basics)
+🎓 **Background:** ERP data extraction, automated report pipelines, stakeholder reporting across 10 countries
+🌱 **Currently building:** data pipelines & analytics-engineering projects (see pinned repos)
+
+📫 [LinkedIn] https://www.linkedin.com/in/umutcanyagmur/ · [E-Mail](mailto:umutcanyagmur@outlook.com)
