@@ -1,13 +1,15 @@
-# Hi, I'm Umutcan Yagmur 👋
+# Hallo, ich bin Umutcan Yagmur 👋
 
-**Data Analyst / Analytics Engineer** with an M.Sc. in Computer Science (TU Darmstadt)
-and 2.5 years of hands-on Business Intelligence experience.
+**Data Analyst / Analytics Engineer** mit M.Sc. Informatik (TU Darmstadt)
+und 2,5 Jahren praktischer Erfahrung im Business-Intelligence-Bereich.
+Ich mache aus unübersichtlichen, undokumentierten Daten belastbares Reporting
+und Erkenntnisse - und arbeite mich gezielt Richtung Data Engineering vor:
+ETL-Pipelines, SQL-Datenmodellierung und Dashboards.
 
-I turn messy, undocumented data into reliable reporting and insights — and I'm
-building toward the data engineering side: ETL pipelines, SQL modeling, and dashboards.
+🔧 **Tech:** SQL · Python (pandas) · ETL-/Reporting-Pipelines · Power BI · Docker (Grundlagen)
 
-🔧 **Tech:** SQL · Python (pandas) · ETL/Reporting pipelines · Power BI · Docker (basics)
-🎓 **Background:** ERP data extraction, automated report pipelines, stakeholder reporting across 10 countries
-🌱 **Currently building:** data pipelines & analytics-engineering projects (see pinned repos)
+🎓 **Hintergrund:** ERP-Datenerschließung, automatisierte Report-Pipelines, Stakeholder-Reporting in zehn Ländern
 
-📫 [LinkedIn] https://www.linkedin.com/in/umutcanyagmur/ · [E-Mail](mailto:umutcanyagmur@outlook.com)
+🌱 **Aktuell in Arbeit:** Data-Pipeline- und Analytics-Engineering-Projekte (siehe angeheftete Repos)
+
+📫 [LinkedIn](https://www.linkedin.com/in/umutcanyagmur/) · [E-Mail](mailto:umutcanyagmur@outlook.com)
