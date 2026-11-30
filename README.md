@@ -1,15 +1,55 @@
 # Hallo, ich bin Umutcan Yagmur 👋
 
-**Data Analyst / Analytics Engineer** mit M.Sc. Informatik (TU Darmstadt)
-und 2,5 Jahren praktischer Erfahrung im Business-Intelligence-Bereich.
-Ich mache aus unübersichtlichen, undokumentierten Daten belastbares Reporting
-und Erkenntnisse - und arbeite mich gezielt Richtung Data Engineering vor:
-ETL-Pipelines, SQL-Datenmodellierung und Dashboards.
+**Data Analytics | Data Engineering | Data Science | Machine Learning**
 
-🔧 **Tech:** SQL · Python (pandas) · ETL-/Reporting-Pipelines · Power BI · Docker (Grundlagen)
+M.Sc. Informatik (TU Darmstadt) mit praktischer Berufserfahrung
+im Bereich Business Intelligence und SQL-Reporting bei Arjo
+Deutschland sowie abgeschlossener Weiterbildung zum Data
+Scientist (Liora).
 
-🎓 **Hintergrund:** ERP-Datenerschließung, automatisierte Report-Pipelines, Stakeholder-Reporting in zehn Ländern
+Ich erschließe komplexe Datenstrukturen, automatisiere
+Datenprozesse und entwickle datenbasierte Lösungen –
+von der Datenaufbereitung bis zum Machine Learning.
 
-🌱 **Aktuell in Arbeit:** Data-Pipeline- und Analytics-Engineering-Projekte (siehe angeheftete Repos)
+## 🔧 Tech Stack
 
-📫 [LinkedIn](https://www.linkedin.com/in/umutcanyagmur/) · [E-Mail](mailto:umutcanyagmur@outlook.com)
+- **Data Analytics & BI:** SQL, Python, pandas, NumPy,
+  Power BI, Matplotlib, Seaborn
+- **Data Engineering:** ETL, relationale Datenmodellierung,
+  Docker, Git, Linux, Bash
+- **Data Science:** scikit-learn, Feature Engineering,
+  statistische Analyse, Zeitreihenanalyse, Ensemble Learning
+- **Deep Learning & AI:** PyTorch, TensorFlow/Keras,
+  CNNs, Transformers, NLP, LLMs, Computer Vision
+- **Deployment & Anwendungen:** Streamlit, APIs
+
+## 💼 Berufserfahrung
+
+- ERP-Datenerschließung bei Arjo Deutschland
+- Entwicklung und Betreuung von rund 300 SQL-Reports
+- Automatisierung wiederkehrender Reporting-Prozesse
+- Datenqualität und Fehlerursachenanalyse
+- Stakeholder-Reporting in zehn Ländern
+
+## 🚀 Projekte
+
+- Rakuten – Multimodale Produktklassifikation
+  mit DistilBERT, Ensemble Learning, Text-Bild-Fusion
+  und interaktiver Streamlit-Anwendung
+- ETL-Pipelines und relationale Datenmodellierung
+- Interaktive Dashboards und explorative Datenanalyse
+
+## 🎓 Ausbildung
+
+- M.Sc. Informatik – TU Darmstadt
+  - Data Mining, Machine Learning, Deep Learning, NLP
+  - Masterarbeit: Fast Wavelet Transforms for CNNs
+- Data Scientist – Liora
+  - 400 Stunden Weiterbildung, davon 120 Stunden Projektarbeit
+
+## 📫 Kontakt
+
+[LinkedIn](https://www.linkedin.com/in/umutcanyagmur/) ·
+[E-Mail](mailto:umutcanyagmur@outlook.com)
+
+📍 Deutschland · Umzugsbereit
